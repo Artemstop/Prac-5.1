@@ -4,5 +4,6 @@ public class Main {
         System.out.println("изменение 1 dev");
         System.out.println("изменение 2 dev");
         System.out.println("изменение 3 dev");
+        System.out.println("изменение 4 dev");
     }
 }
