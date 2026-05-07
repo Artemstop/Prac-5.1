@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="27fb3981-79cc-4cb7-9810-d084327eb047" name="Changes" comment="Изменение 4 для ветки main">
+      <change afterPath="$PROJECT_DIR$/Main/main.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="HARD" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Artemstop"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Artemstop/practice5",
+    "accountId": "b20ffc0b-358a-444d-89a6-dbb741b2308b"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5
+}]]></component>
+  <component name="ProjectId" id="3DOsDoffJ8KG34CZXFcnJIHaHkP" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "dev",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/Users/Tema/IntelliJIDEAProjects/practice5/Main/src/Main.java"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="27fb3981-79cc-4cb7-9810-d084327eb047" name="Changes" comment="" />
+      <created>1778164333794</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778164333794</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Update Readme.md in main">
+      <option name="closed" value="true" />
+      <created>1778164587113</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1778164587113</updated>
+    </task>
+    <task id="LOCAL-00002" summary="add Main.java in main brach">
+      <option name="closed" value="true" />
+      <created>1778168004625</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1778168004625</updated>
+    </task>
+    <task id="LOCAL-00003" summary="add Main.java in dev brach">
+      <option name="closed" value="true" />
+      <created>1778168592183</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1778168592183</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Изменение 1 для ветки main">
+      <option name="closed" value="true" />
+      <created>1778169173802</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1778169173802</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Изменение 2 для ветки main">
+      <option name="closed" value="true" />
+      <created>1778169194170</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1778169194170</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Изменение 2 для ветки main">
+      <option name="closed" value="true" />
+      <created>1778169207965</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1778169207965</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Изменение 3 для ветки main">
+      <option name="closed" value="true" />
+      <created>1778169231822</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1778169231822</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Изменение 4 для ветки main">
+      <option name="closed" value="true" />
+      <created>1778169244720</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1778169244720</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="OPEN_GENERIC_TABS">
+      <map>
+        <entry key="c914a2f6-28cf-4a69-a9d8-2805fac83b2f" value="TOOL_WINDOW" />
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+        <entry key="c914a2f6-28cf-4a69-a9d8-2805fac83b2f">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Update Readme.md in main" />
+    <MESSAGE value="add Main.java in main brach" />
+    <MESSAGE value="add Main.java in dev brach" />
+    <MESSAGE value="Изменение 1 для ветки main" />
+    <MESSAGE value="Изменение 2 для ветки main" />
+    <MESSAGE value="Изменение 3 для ветки main" />
+    <MESSAGE value="Изменение 4 для ветки main" />
+    <option name="LAST_COMMIT_MESSAGE" value="Изменение 4 для ветки main" />
+  </component>
+</project>
